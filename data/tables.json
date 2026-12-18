@@ -1,0 +1,82 @@
+[
+ {
+  "_id": "MO9iuX11jupG3mmk",
+  "name": "Garden Raid: Farm Creature",
+  "formula": "1d6",
+  "replacement": true,
+  "displayRoll": true,
+  "description": "Roll when a farm creature appears (Scene 5).",
+  "results": [
+   {
+    "_id": "MW38lx2UUBDJc0aI",
+    "type": "document",
+    "documentUuid": "Actor.tftTN4bClhpRoerL",
+    "name": "Cat",
+    "description": "Hops out of the pickup truck and chases the nearest rabbit.",
+    "img": "modules/bnb-garden-raid/tokens/creatures/house-cat.webp",
+    "weight": 2,
+    "range": [
+     1,
+     2
+    ],
+    "drawn": false
+   },
+   {
+    "_id": "MdhnmX8QwS9wf7Kr",
+    "type": "document",
+    "documentUuid": "Actor.XRRNqhiJjsfHHDUh",
+    "name": "Dog",
+    "description": "Comes out of the doghouse, approaches without attacking and barks: a creature now appears on 1-2.",
+    "img": "modules/bnb-garden-raid/tokens/creatures/medium-dog.webp",
+    "weight": 1,
+    "range": [
+     3,
+     3
+    ],
+    "drawn": false
+   },
+   {
+    "_id": "gILwd4hU73nHAvqY",
+    "type": "document",
+    "documentUuid": "Actor.dXR8hxwJcvWn7Vfk",
+    "name": "Girl",
+    "description": "Comes from the building and runs after a rabbit to catch it.",
+    "img": "icons/svg/mystery-man.svg",
+    "weight": 1,
+    "range": [
+     4,
+     4
+    ],
+    "drawn": false
+   },
+   {
+    "_id": "JOdPeybntLljYpym",
+    "type": "document",
+    "documentUuid": "Actor.4wLMGn9LWp4PJFZ4",
+    "name": "Boy",
+    "description": "Comes from the building and runs after a rabbit to catch it.",
+    "img": "icons/svg/mystery-man.svg",
+    "weight": 1,
+    "range": [
+     5,
+     5
+    ],
+    "drawn": false
+   },
+   {
+    "_id": "4ymJQo3qVUssV5BA",
+    "type": "document",
+    "documentUuid": "Actor.Q40c2z3X3qSvAnhc",
+    "name": "Housewife",
+    "description": "Comes from the building and chases the nearest rabbit with a broom: 1 damage each round.",
+    "img": "icons/svg/mystery-man.svg",
+    "weight": 1,
+    "range": [
+     6,
+     6
+    ],
+    "drawn": false
+   }
+  ]
+ }
+]

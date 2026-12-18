@@ -1,0 +1,154 @@
+[
+ {
+  "_id": "EeKPYVIBGUBf2UGI",
+  "name": "The Garden Raid",
+  "folder": null,
+  "pages": [
+   {
+    "_id": "T8Dw1yiU6bQ1ym5Q",
+    "name": "The Garden Raid",
+    "type": "text",
+    "title": {
+     "show": true,
+     "level": 1
+    },
+    "text": {
+     "format": 1,
+     "content": "<h2>Using this module</h2><p>An introductory adventure for 3 to 6 new 1st-level characters. It walks a party of young rabbits through the game's basic procedures: jumping, the Ice Crack, Herb Scramble, Fox &amp; Rabbit and Trap Snapper mini-games, a raid on a farm garden, and spending Advancement Points. It is set in Coneylaeth, a sheltered coastal valley. Players can make new characters or bring existing ones; a mixed party works best (a Scout and an Herbalist help most).</p><p>Each scene below has its own page: what Yaupon tells the young rabbits (restated; read it in your own words), what the GM does, and the AP awards. Scenes with a board link to a ready Foundry scene with a hex grid matching the board. Things hidden from the players (herbs, vegetables, obstacles, trap clues, farm creatures) are placed as GM-hidden tiles and tokens: select them and toggle visibility to reveal them.</p><h2>Scenes</h2><ul><li>@UUID[JournalEntry.EeKPYVIBGUBf2UGI.JournalEntryPage.1aCYrQsa4lAPZgOF]{Setup: Yaupon gathers the kits}</li><li>@UUID[JournalEntry.EeKPYVIBGUBf2UGI.JournalEntryPage.PqlBDZ7uo73yaL7y]{Scene 1: The Berries}</li><li>@UUID[JournalEntry.EeKPYVIBGUBf2UGI.JournalEntryPage.Ecgv9DJ2xeCnY8Sy]{Scene 2: The Frozen Stream}: @UUID[Scene.hjesRpTVc2vXTxTw]{Ice Crack board}</li><li>@UUID[JournalEntry.EeKPYVIBGUBf2UGI.JournalEntryPage.96EsdjyjNj1gy3Mh]{Scene 3: Finding Herbs}: @UUID[Scene.SAL2MLDo6ilhNSD3]{Orchard Battleboard}</li><li>@UUID[JournalEntry.EeKPYVIBGUBf2UGI.JournalEntryPage.Mz56L1EJIBt3ERSA]{Scene 4: The Scary Dog}: @UUID[Scene.IWyFASJjJ0uDlOJg]{Pursuit Board}</li><li>@UUID[JournalEntry.EeKPYVIBGUBf2UGI.JournalEntryPage.JdwHDlbU99UkxVlK]{Scene 5: In the Garden}: @UUID[Scene.OiN4kEQJuT6BWQb7]{Farm Battleboard}</li><li>@UUID[JournalEntry.EeKPYVIBGUBf2UGI.JournalEntryPage.hsSoe3guTkRHv46I]{Scene 6: The Trap}: @UUID[Scene.j35XvFDoVGufSWcU]{Pine Forest Battleboard}</li><li>@UUID[JournalEntry.EeKPYVIBGUBf2UGI.JournalEntryPage.WFIJKlDgnE6pIj8y]{Scene 7: Back Home}</li></ul><h2>Advancement Points at a glance</h2><table><tr><th>Scene</th><th>AP</th></tr><tr><td>2. The Frozen Stream</td><td>1 to each rabbit once across</td></tr><tr><td>3. Finding Herbs</td><td>1 to each rabbit who finds at least one herb</td></tr><tr><td>4. The Scary Dog</td><td>1 to each rabbit once all have crossed</td></tr><tr><td>5. In the Garden</td><td>Each rabbit who escapes with food: AP equal to the food's points</td></tr><tr><td>6. The Trap</td><td>1 to each rabbit, +1 to the rabbit who disarms the trap</td></tr></table><p>Players may spend AP as they earn them or save them.</p><h2>A note on the season</h2><p>The adventure's cover blurb places it in late winter with the first spring buds, but the opening scene says it is late autumn and an early freeze and snow have caught the warren short of winter stores. The scenes all assume snow on the ground and frozen water; the cover's season is not used anywhere else.</p>"
+    },
+    "sort": 100000
+   },
+   {
+    "_id": "1aCYrQsa4lAPZgOF",
+    "name": "Setup: Yaupon gathers the kits",
+    "type": "text",
+    "title": {
+     "show": true,
+     "level": 1
+    },
+    "text": {
+     "format": 1,
+     "content": "<p>An early freeze and snow have surprised the warren, which has not stored enough food for winter. Yaupon, a Storyteller, gathers the young rabbits in a large chamber: it is time for the kits to do their part. He will lead them on a trip to Ethan's Garden to bring back vegetables for winter storage. He reminds them of the heroes in his stories, warns them that the world is dangerous, and tells them to watch for predators, traps and other hazards. He knows the way and will guide them, but they must solve the problems themselves.</p><h3>For the GM</h3><ul><li>@UUID[Actor.F47iiY7t7d39WHEz]{Yaupon} carries two prepared Redberries in a woven bag. The young rabbits carry nothing at the start.</li><li>Yaupon leads between scenes. At each scene he sets up the challenge, then steps back and watches, ready to step in if things go badly.</li></ul>"
+    },
+    "sort": 200000
+   },
+   {
+    "_id": "PqlBDZ7uo73yaL7y",
+    "name": "Scene 1: The Berries",
+    "type": "text",
+    "title": {
+     "show": true,
+     "level": 1
+    },
+    "text": {
+     "format": 1,
+     "content": "<p>A few minutes into the snow, one of the kits says they are hungry. Yaupon shows them a small bushy yaupon holly, his namesake, with ripe red berries high above them: the berries are good to eat. To reach them, jump. But first, always look around for predators. He posts (stands up on his hind legs and looks all around), then leaps, takes a berry in his mouth, and steps back to eat it. Now each of them tries.</p><h3>For the GM</h3><ul><li>The berries are about 1 meter up. A rabbit with STR Rating 1 or more can reach one. A rabbit with STR Rating 0 jumps only about half a meter and falls short; Yaupon fetches a berry for anyone who cannot reach.</li><li>If a rabbit jumps without first posting to look for predators, Yaupon scolds them.</li></ul>"
+    },
+    "sort": 300000
+   },
+   {
+    "_id": "Ecgv9DJ2xeCnY8Sy",
+    "name": "Scene 2: The Frozen Stream",
+    "type": "text",
+    "title": {
+     "show": true,
+     "level": 1
+    },
+    "text": {
+     "format": 1,
+     "content": "<p>A little further on, Yaupon stops them. A stream lies hidden under the snow ahead. It may be frozen, but the ice is probably weak. He could leap it, but it is too far for the kits, so they must cross carefully where the wind has cleared the snow and they can see the cracks.</p><h3>For the GM</h3><ul><li>Open the @UUID[Scene.hjesRpTVc2vXTxTw]{Ice Crack board}, explain the Ice Crack mini-game (below) and let each rabbit try to cross.</li><li>A rabbit that falls through must make a swimming check and climb out on the far side. Yaupon then tells them to groom the water out of their fur at once and huddle together to get warm: getting wet in winter is very dangerous, and the best cure is to get underground and huddle as soon as possible.</li><li>Once across: 1 AP to each rabbit.</li></ul><h3>Ice Crack (rulebook p.42)</h3><ul><li>Every rabbit starts on the same bank, in a hex that overlaps the bank. The entry hex has no cracks.</li><li>Each turn a rabbit advances one hex in any direction; the move sets its facing. On entering a hex (including the entry hex), roll 1d6, add the cracks already in the rabbit's hex, and add cracks ahead of it from the table: Adjacent = the two hexes in front and to the side nearer the far shore; Forward = two hexes straight ahead; Lateral = two hexes away, to the side nearer the far shore. New cracks add to existing ones.</li><li>Breakthrough: with a threshold of 5, a rabbit may stand in a hex with 5 cracks but may not enter one with 6 or more. A rabbit with no hex it may enter, or cut off from both shores, falls through. Cut off from the far shore but able to return: a draw.</li><li>Moving back into a hex already crossed is allowed, but the roll still follows, so the cracks only get worse.</li><li>Several rabbits: don't cross in single file. Two crossing: breakthrough at 6 cracks; three or four: 7; five or more: 8.</li><li>Size: animals smaller than a rabbit subtract 1 from each roll; larger ones add 1.</li><li>Tip: mark cracks with Foundry text drawings (a number per hex) or the board's note tool.</li></ul><table><tr><th>Roll + cracks</th><th>Adjacent (A)</th><th>Forward (F)</th><th>Lateral (L)</th></tr><tr><td>1</td><td>1</td><td>0</td><td>0</td></tr><tr><td>2</td><td>1</td><td>1</td><td>0</td></tr><tr><td>3</td><td>1</td><td>1</td><td>1</td></tr><tr><td>4</td><td>2</td><td>1</td><td>1</td></tr><tr><td>5</td><td>2</td><td>2</td><td>1</td></tr><tr><td>6</td><td>2</td><td>2</td><td>2</td></tr><tr><td>7</td><td>3</td><td>2</td><td>2</td></tr><tr><td>8</td><td>3</td><td>3</td><td>2</td></tr><tr><td>9</td><td>3</td><td>3</td><td>3</td></tr><tr><td>10</td><td>4</td><td>3</td><td>3</td></tr><tr><td>11</td><td>4</td><td>4</td><td>3</td></tr><tr><td>12</td><td>4</td><td>4</td><td>4</td></tr></table>"
+    },
+    "sort": 400000
+   },
+   {
+    "_id": "96EsdjyjNj1gy3Mh",
+    "name": "Scene 3: Finding Herbs",
+    "type": "text",
+    "title": {
+     "show": true,
+     "level": 1
+    },
+    "text": {
+     "format": 1,
+     "content": "<p>In an orchard, the trees have kept most of the snow off the ground. Yaupon says to watch for chances like this. They will spend a few moments searching for herbs before more snow makes it harder. Herbs have interesting smells and are very useful once Herbalists prepare them. They are to look for predators first, then spread out, search, and bring him a sample of anything they find. They won't carry herbs today, since they need their mouths and fur for the garden food; this is practice.</p><h3>For the GM</h3><ul><li>Open the @UUID[Scene.SAL2MLDo6ilhNSD3]{Orchard Battleboard}. The Herb Scramble markers are already placed as hidden tiles (only the GM sees them): six Clear in a ring, four Cloudy in a string, two Murky side by side and one Dense. Move them if you like, keeping those shapes.</li><li>The adventure asks for orchard herbs of every clarity, including Redberry. Suggested herbs for the markers (all grow in orchards; change them freely): Clear = <strong>Redberry</strong>; Cloudy = Bounceberry; Murky = Pumpkin Seeds; Dense = Hero Flower. All of them are in the system's Herbal compendium.</li><li>If any rabbit collects Redberries, Yaupon keeps them. Any other herbs found are left behind.</li><li>1 AP to each rabbit who finds at least one herb.</li></ul><h3>Herb Scramble (rulebook p.88)</h3><ul><li>Roll 1d6 to see who searches first (high goes first).</li><li>Searches: a rabbit searching alone or competitively searches SML Rating + 2d6 hexes. Rabbits searching together share SML Ratings added together + 2d6 hexes. (No statistics available: 12 hexes alone, 6 each together.)</li><li>On each search the player names a hex. If it holds a marker, announce two sprigs of that herb's Source and Clarity (for example, two sprigs of a Floral herb that is Cloudy) and remove the marker. If not, but a marker is in an adjacent hex, privately tell the player only &quot;Herbal scent&quot;. Otherwise, &quot;No scent&quot;.</li><li>A search takes 10 minutes. The party may spend another 10 minutes for the same number of searches again; the markers stay where they are.</li><li>Each hex with an herb gives two sprigs. Remember rabbits count only to four.</li></ul>"
+    },
+    "sort": 500000
+   },
+   {
+    "_id": "Mz56L1EJIBt3ERSA",
+    "name": "Scene 4: The Scary Dog",
+    "type": "text",
+    "title": {
+     "show": true,
+     "level": 1
+    },
+    "text": {
+     "format": 1,
+     "content": "<p>Past the orchard lies an unharvested cornfield. Yaupon warns them to cross quickly: the farmer's dachshund often plays here, chasing and barking at the crows, and she will certainly chase rabbits she sees. She is very fast, so they must be alert; quick turns to one side or the other often fool her. They should be wary of diving into any burrow in the field, because the dog may follow, and a snake may live there, hunting the field mice. Once across, the garden is close.</p><h3>For the GM</h3><ul><li>Open the @UUID[Scene.IWyFASJjJ0uDlOJg]{Pursuit Board} for the Fox &amp; Rabbit mini-game. The @UUID[Actor.Q0STu20eFCHFaqdu]{Dachshund} (Small Dog, Terrier, from the Bestiary) is on the red fox hex.</li><li>The rabbits cross one at a time; the next may start any time after the one before has gone.</li><li>If the dog is sure to catch a rabbit, Yaupon may imitate her owner's whistle: she trots off to the side of the board until she notices the next rabbit running across.</li><li>If a rabbit is hurt, Yaupon heals it with a Redberry.</li><li>When all have crossed: 1 AP to each rabbit.</li></ul><h3>The board (rulebook pp.45-47, 54)</h3><ul><li>The chase follows the Pursuit rules with all basic and special tactics. Fugitives escape when they reach a green refuge hex on the left; only Fugitives may enter refuge hexes. Fugitives start within 2 hexes of the midline (the darker hexes), at the distance set by the predator's iPD.</li><li>Obstacles: the 20 bush hexes hold hidden obstacle tiles shuffled for a Farm (5 Major, 15 Minor). Reveal all of them at the start of the first round, once the Fugitives are placed. The blank tiles are Minor obstacles.</li><li>Pursuer setup: a Chaser starts on the red fox hex facing the middle of the board.</li></ul>"
+    },
+    "sort": 600000
+   },
+   {
+    "_id": "JdwHDlbU99UkxVlK",
+    "name": "Scene 5: In the Garden",
+    "type": "text",
+    "title": {
+     "show": true,
+     "level": 1
+    },
+    "text": {
+     "format": 1,
+     "content": "<p>Nearing the garden, Yaupon warns them to be quick. A cat and a dog are often about, and the humans most dangerous of all. The garden is fenced, so they must find a way in, grab the best vegetables they can, get back out through the fence, and run with their food by whichever exit looks safest. They are not to stop and fight the cat or dog if they value their lives, but they must not drop the food either: the warren needs it.</p><h3>For the GM</h3><ul><li>Open the @UUID[Scene.OiN4kEQJuT6BWQb7]{Farm Battleboard}. Ten vegetables lie face down (hidden tiles) on garden hexes, no more than one per hex. You may move them anywhere in the garden; they need not match the pictures.</li><li>Half the rabbits enter by the left exit arrow and half by the right, moving in initiative order. Yaupon stays off the board.</li><li>A rabbit moving onto a vegetable's hex turns it face up (reveal the tile). It may pick it up, which ends its turn, or leave it and keep moving if it has MP left.</li><li>Farm creatures: each round after the first rabbit moves next to the garden fence, roll 1d6; on a 1 a farm creature appears (1 or 2 while the dog is barking). Then roll on @UUID[RollTable.MO9iuX11jupG3mmk]{Farm Creature}: 1-2 Cat, 3 Dog, 4 Girl, 5 Boy, 6 Housewife. The @UUID[Macro.huLQxzYX5Rp1LP2Y]{Farm creature check} macro does both rolls.</li><li>The @UUID[Actor.tftTN4bClhpRoerL]{Cat} hops out of the pickup truck and chases the nearest rabbit. The @UUID[Actor.XRRNqhiJjsfHHDUh]{Dog} comes out of the doghouse and approaches but does not attack; its loud barking raises the chance of another arrival to 1-2. The @UUID[Actor.dXR8hxwJcvWn7Vfk]{Girl} or @UUID[Actor.4wLMGn9LWp4PJFZ4]{Boy} comes out of the building and runs after a rabbit to catch it. The @UUID[Actor.Q40c2z3X3qSvAnhc]{Housewife} comes out of the building and chases the nearest rabbit with a broom, doing 1 point of damage each round.</li><li>Their tokens wait hidden on the board where they appear: reveal the one rolled.</li><li>The scene ends when every rabbit has left by an exit. Each rabbit that escapes with food gets AP equal to the points of the food it carried out.</li></ul><h3>The vegetables</h3><table><tr><th>Vegetable</th><th>Count</th><th>Points</th><th>Carried in</th></tr><tr><td>Lettuce</td><td>2</td><td>2</td><td>mouth</td></tr><tr><td>Squash</td><td>2</td><td>2</td><td>mouth</td></tr><tr><td>Eggplant</td><td>1</td><td>3</td><td>mouth</td></tr><tr><td>Tomato</td><td>1</td><td>3</td><td>mouth</td></tr><tr><td>Onion (small)</td><td>2</td><td>1</td><td>fur</td></tr><tr><td>Strawberries</td><td>2</td><td>1</td><td>fur</td></tr></table><p>1-point items are small enough to tuck into the fur; 2-point and larger items must be carried in the mouth.</p><h3>The Farm Battleboard (key)</h3><ul><li>The garden's woven wire fence (red lines) cannot be climbed or bitten through and is buried half a meter deep. Its southern edge is a stone wall.</li><li>The doghouse on the northern edge, next to #1, costs +1 MP to enter.</li><li>Rabbits can go under the pickup truck's bed; getting into the bed takes Jump or Climb (mark it with a canopy token).</li><li>Red dashed line around a tree hex: +1 MP to enter the trunk hex. Climbing a tree needs Climb ability; the yellow bird marks where it can be climbed from the ground.</li><li>Exits are only at the two blue arrows.</li></ul>"
+    },
+    "sort": 700000
+   },
+   {
+    "_id": "hsSoe3guTkRHv46I",
+    "name": "Scene 6: The Trap",
+    "type": "text",
+    "title": {
+     "show": true,
+     "level": 1
+    },
+    "text": {
+     "format": 1,
+     "content": "<p>Yaupon congratulates them on the raid and takes a different way home, avoiding the dachshund and the frozen stream. Cutting through a stretch of woods, he suddenly stops them: there is a hazard here, he will not say what, and they must investigate carefully and make it safe if they find it.</p><h3>For the GM</h3><ul><li>Open the @UUID[Scene.j35XvFDoVGufSWcU]{Pine Forest Battleboard} and run the Trap Snapper mini-game with a <strong>live trap</strong>.</li><li>Placed as hidden tiles: the bait (carrots) in the trap hex, and a dark hidden marker on the trap's second hex, its only entrance (the &quot;shaded hex&quot;). Decoy clue tiles (stick, length of vine, glint of metal, disturbed earth) are hidden near the other numbered hexes. Move them if you like.</li><li>Rabbits must put down any food they carry in the mouth to have full use of it. Make sure all dropped food is picked up again before leaving.</li><li>If a rabbit is caught, Yaupon tells the others it is up to them to get it out.</li><li>When the mini-game ends: 1 AP to each rabbit, and 1 more to the rabbit who disarms the trap.</li></ul><h3>Live trap (rulebook p.74, quick reference p.182)</h3><ul><li>The trap fills the bait hex and one adjacent hex, which is the only way into the bait hex. The only clue is the bait (a carrot or other prized food) in the trap hex. Concealment DV 2, disarm DV 4.</li><li>Entering the bait hex springs the trap. Kicking the trap from any adjacent hex except the bait hex and the shaded hex disarms it. Kicking the bait from the shaded hex also springs it.</li><li>A caught rabbit takes no damage, but in this cold it risks hypothermia: a CON check (DV 6) each hour in the trap, the DV rising by 1 each hour.</li></ul><h3>Trap Snapper (rulebook p.75)</h3><ul><li>Rabbits start at either exit arrow. A turn is a move, then one action.</li><li>Move 0 to 6 hexes whatever the SPD Rating, following the board's terrain costs but ignoring facing. Entering a hex with a hidden clue turns it face up (to make it easier, also turn up clues next to the rabbit). A real clue stays face up; a decoy is removed. Bait found: 1 victory point.</li><li>Actions: kick dirt into an adjacent hex; poke a stick into an adjacent hex; throw a rock into an adjacent hex; chew vine in this or an adjacent hex; kick an object in an adjacent hex; pull an object in an adjacent hex; jump onto an object in an adjacent hex (moving there); or Post, which turns up all clues one or two hexes away.</li><li>Tripping the trap ends the game for that rabbit. Disarming it ends the game; a quick disarm earns a time bonus (1-3 turns +3 VP, 4-6 +2, 7-9 +1).</li><li>In this adventure the reward is the AP above; victory points matter only if you play it as a contest.</li></ul>"
+    },
+    "sort": 800000
+   },
+   {
+    "_id": "WFIJKlDgnE6pIj8y",
+    "name": "Scene 7: Back Home",
+    "type": "text",
+    "title": {
+     "show": true,
+     "level": 1
+    },
+    "text": {
+     "format": 1,
+     "content": "<p>At home, have the warren congratulate the party, and Yaupon encourage anyone who did less well. Players assign any AP they have not spent, with advice if they ask.</p><p>The adventure can be run again for new characters joining a campaign, even for a single new player. It also works with non-rabbit characters, though it was written for rabbits. Any of the mini-games can be replayed for fun.</p>"
+    },
+    "sort": 900000
+   },
+   {
+    "_id": "FSobN1sDgExnY0Iy",
+    "name": "Yaupon",
+    "type": "text",
+    "title": {
+     "show": true,
+     "level": 1
+    },
+    "text": {
+     "format": 1,
+     "content": "<p>A Storyteller of the warren and the kits' guide on their first trip. He has made the garden run many times. He tells stories of heroic rabbits, keeps a close eye on the young ones and steps in only when they are in real trouble. He carries a woven bag with two prepared Redberries.</p><p>The adventure gives no statistics for Yaupon. His sheet has the system's starting values; fill them in if he needs to roll.</p>"
+    },
+    "sort": 1000000
+   }
+  ],
+  "flags": {
+   "bnb-garden-raid": {
+    "source": "The Garden Raid (Frog God Games, 2018), restated"
+   }
+  }
+ }
+]

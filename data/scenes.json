@@ -1,0 +1,1101 @@
+[
+ {
+  "_id": "hjesRpTVc2vXTxTw",
+  "name": "Garden Raid 2: The Frozen Stream (Ice Crack)",
+  "folder": null,
+  "navigation": true,
+  "navOrder": 1,
+  "navName": "",
+  "width": 1735,
+  "height": 2126,
+  "padding": 0,
+  "backgroundColor": "#2a3b24",
+  "levels": [
+   {
+    "_id": "WR9uTDfjLjxovZzp",
+    "name": "Board",
+    "sort": 0,
+    "background": {
+     "src": "modules/bnb-garden-raid/maps/ice-crack.webp"
+    }
+   }
+  ],
+  "initialLevel": "WR9uTDfjLjxovZzp",
+  "grid": {
+   "type": 2,
+   "size": 150,
+   "distance": 1,
+   "units": "hex",
+   "style": "solidLines",
+   "thickness": 1,
+   "color": "#000000",
+   "alpha": 0.0
+  },
+  "tokenVision": false,
+  "fog": {
+   "exploration": false
+  },
+  "environment": {
+   "globalLight": {
+    "enabled": true
+   },
+   "darknessLevel": 0
+  },
+  "notes": [
+   {
+    "_id": "qdlk3GWLZoDhVTkf",
+    "entryId": "EeKPYVIBGUBf2UGI",
+    "pageId": "Ecgv9DJ2xeCnY8Sy",
+    "x": 225,
+    "y": 87,
+    "text": "Scene 2: Ice Crack",
+    "fontSize": 32,
+    "iconSize": 64,
+    "texture": {
+     "src": "icons/svg/book.svg",
+     "tint": "#ffd24a"
+    },
+    "textAnchor": 1,
+    "global": false
+   }
+  ],
+  "tiles": [],
+  "tokens": [],
+  "drawings": [],
+  "flags": {
+   "bnb-garden-raid": {
+    "source": "Bunnies & Burrows Battleboards; grid aligned to the printed hexes"
+   }
+  }
+ },
+ {
+  "_id": "SAL2MLDo6ilhNSD3",
+  "name": "Garden Raid 3: Finding Herbs (Orchard)",
+  "folder": null,
+  "navigation": true,
+  "navOrder": 2,
+  "navName": "",
+  "width": 2768,
+  "height": 2103,
+  "padding": 0,
+  "backgroundColor": "#2a3b24",
+  "levels": [
+   {
+    "_id": "hnrx9Fm4JdGSrFA7",
+    "name": "Board",
+    "sort": 0,
+    "background": {
+     "src": "modules/bnb-garden-raid/maps/orchard.webp"
+    }
+   }
+  ],
+  "initialLevel": "hnrx9Fm4JdGSrFA7",
+  "grid": {
+   "type": 2,
+   "size": 250,
+   "distance": 1,
+   "units": "hex",
+   "style": "solidLines",
+   "thickness": 1,
+   "color": "#000000",
+   "alpha": 0.0
+  },
+  "tokenVision": false,
+  "fog": {
+   "exploration": false
+  },
+  "environment": {
+   "globalLight": {
+    "enabled": true
+   },
+   "darknessLevel": 0
+  },
+  "notes": [
+   {
+    "_id": "3QsZ2kg6w0BRPcAv",
+    "entryId": "EeKPYVIBGUBf2UGI",
+    "pageId": "96EsdjyjNj1gy3Mh",
+    "x": 1500,
+    "y": 2093,
+    "text": "Scene 3: Herb Scramble",
+    "fontSize": 32,
+    "iconSize": 64,
+    "texture": {
+     "src": "icons/svg/book.svg",
+     "tint": "#ffd24a"
+    },
+    "textAnchor": 1,
+    "global": false
+   }
+  ],
+  "tiles": [
+   {
+    "_id": "9cxyic3QC44hxSvm",
+    "texture": {
+     "src": "modules/bnb-garden-raid/tiles/herb-clear.webp"
+    },
+    "x": 672,
+    "y": 1149,
+    "width": 155,
+    "height": 155,
+    "hidden": true,
+    "sort": 10
+   },
+   {
+    "_id": "RNwlPQgG7XzXOdiG",
+    "texture": {
+     "src": "modules/bnb-garden-raid/tiles/herb-clear.webp"
+    },
+    "x": 1172,
+    "y": 1149,
+    "width": 155,
+    "height": 155,
+    "hidden": true,
+    "sort": 10
+   },
+   {
+    "_id": "QahVE1hm106pm1YJ",
+    "texture": {
+     "src": "modules/bnb-garden-raid/tiles/herb-clear.webp"
+    },
+    "x": 798,
+    "y": 933,
+    "width": 155,
+    "height": 155,
+    "hidden": true,
+    "sort": 10
+   },
+   {
+    "_id": "UHRtUBlPjMLnoh8m",
+    "texture": {
+     "src": "modules/bnb-garden-raid/tiles/herb-clear.webp"
+    },
+    "x": 1048,
+    "y": 933,
+    "width": 155,
+    "height": 155,
+    "hidden": true,
+    "sort": 10
+   },
+   {
+    "_id": "JDOc8olzMbkgbQEM",
+    "texture": {
+     "src": "modules/bnb-garden-raid/tiles/herb-clear.webp"
+    },
+    "x": 798,
+    "y": 1366,
+    "width": 155,
+    "height": 155,
+    "hidden": true,
+    "sort": 10
+   },
+   {
+    "_id": "sJLd9DKEbCYywzQ6",
+    "texture": {
+     "src": "modules/bnb-garden-raid/tiles/herb-clear.webp"
+    },
+    "x": 1048,
+    "y": 1366,
+    "width": 155,
+    "height": 155,
+    "hidden": true,
+    "sort": 10
+   },
+   {
+    "_id": "gwXz2U5Q2M0WQGxb",
+    "texture": {
+     "src": "modules/bnb-garden-raid/tiles/herb-cloudy.webp"
+    },
+    "x": 1798,
+    "y": 500,
+    "width": 155,
+    "height": 155,
+    "hidden": true,
+    "sort": 10
+   },
+   {
+    "_id": "WucVLkdy9bR8BITw",
+    "texture": {
+     "src": "modules/bnb-garden-raid/tiles/herb-cloudy.webp"
+    },
+    "x": 2048,
+    "y": 500,
+    "width": 155,
+    "height": 155,
+    "hidden": true,
+    "sort": 10
+   },
+   {
+    "_id": "MEHAxPDFJbYcU6dt",
+    "texture": {
+     "src": "modules/bnb-garden-raid/tiles/herb-cloudy.webp"
+    },
+    "x": 2172,
+    "y": 716,
+    "width": 155,
+    "height": 155,
+    "hidden": true,
+    "sort": 10
+   },
+   {
+    "_id": "jBFCMgJO9CLbAc9e",
+    "texture": {
+     "src": "modules/bnb-garden-raid/tiles/herb-cloudy.webp"
+    },
+    "x": 2048,
+    "y": 933,
+    "width": 155,
+    "height": 155,
+    "hidden": true,
+    "sort": 10
+   },
+   {
+    "_id": "6mt1joxIzukPOfeN",
+    "texture": {
+     "src": "modules/bnb-garden-raid/tiles/herb-murky.webp"
+    },
+    "x": 1922,
+    "y": 1582,
+    "width": 155,
+    "height": 155,
+    "hidden": true,
+    "sort": 10
+   },
+   {
+    "_id": "AxMojjAQCnDYN1Ma",
+    "texture": {
+     "src": "modules/bnb-garden-raid/tiles/herb-murky.webp"
+    },
+    "x": 2172,
+    "y": 1582,
+    "width": 155,
+    "height": 155,
+    "hidden": true,
+    "sort": 10
+   },
+   {
+    "_id": "CEXCOYFkbwmRAL1H",
+    "texture": {
+     "src": "modules/bnb-garden-raid/tiles/herb-dense.webp"
+    },
+    "x": 422,
+    "y": 283,
+    "width": 155,
+    "height": 155,
+    "hidden": true,
+    "sort": 10
+   }
+  ],
+  "tokens": [],
+  "drawings": [],
+  "flags": {
+   "bnb-garden-raid": {
+    "source": "Bunnies & Burrows Battleboards; grid aligned to the printed hexes"
+   }
+  }
+ },
+ {
+  "_id": "IWyFASJjJ0uDlOJg",
+  "name": "Garden Raid 4: The Scary Dog (Pursuit Board)",
+  "folder": null,
+  "navigation": true,
+  "navOrder": 3,
+  "navName": "",
+  "width": 3401,
+  "height": 2023,
+  "padding": 0,
+  "backgroundColor": "#2a3b24",
+  "levels": [
+   {
+    "_id": "63MHFxVlWrpGEDbE",
+    "name": "Board",
+    "sort": 0,
+    "background": {
+     "src": "modules/bnb-garden-raid/maps/pursuit-board.webp"
+    }
+   }
+  ],
+  "initialLevel": "63MHFxVlWrpGEDbE",
+  "grid": {
+   "type": 2,
+   "size": 150,
+   "distance": 1,
+   "units": "hex",
+   "style": "solidLines",
+   "thickness": 1,
+   "color": "#000000",
+   "alpha": 0.0
+  },
+  "tokenVision": false,
+  "fog": {
+   "exploration": false
+  },
+  "environment": {
+   "globalLight": {
+    "enabled": true
+   },
+   "darknessLevel": 0
+  },
+  "notes": [
+   {
+    "_id": "qTI9VrodSpl32UD3",
+    "entryId": "EeKPYVIBGUBf2UGI",
+    "pageId": "Mz56L1EJIBt3ERSA",
+    "x": 225,
+    "y": 87,
+    "text": "Scene 4: Fox & Rabbit",
+    "fontSize": 32,
+    "iconSize": 64,
+    "texture": {
+     "src": "icons/svg/book.svg",
+     "tint": "#ffd24a"
+    },
+    "textAnchor": 1,
+    "global": false
+   }
+  ],
+  "tiles": [
+   {
+    "_id": "nz98JCiO1umuEXn4",
+    "texture": {
+     "src": "modules/bnb-garden-raid/tiles/obstacle-minor.webp"
+    },
+    "x": 850,
+    "y": 167,
+    "width": 99,
+    "height": 99,
+    "hidden": true,
+    "sort": 10
+   },
+   {
+    "_id": "r6VLE5E43aRWED7q",
+    "texture": {
+     "src": "modules/bnb-garden-raid/tiles/obstacle-minor.webp"
+    },
+    "x": 476,
+    "y": 297,
+    "width": 99,
+    "height": 99,
+    "hidden": true,
+    "sort": 10
+   },
+   {
+    "_id": "ETndX0kTtpkxFRZv",
+    "texture": {
+     "src": "modules/bnb-garden-raid/tiles/obstacle-minor.webp"
+    },
+    "x": 1526,
+    "y": 297,
+    "width": 99,
+    "height": 99,
+    "hidden": true,
+    "sort": 10
+   },
+   {
+    "_id": "S79QU4o0b3fOoObj",
+    "texture": {
+     "src": "modules/bnb-garden-raid/tiles/obstacle-minor.webp"
+    },
+    "x": 2576,
+    "y": 297,
+    "width": 99,
+    "height": 99,
+    "hidden": true,
+    "sort": 10
+   },
+   {
+    "_id": "UMl6iToeYZZthSsn",
+    "texture": {
+     "src": "modules/bnb-garden-raid/tiles/obstacle-minor.webp"
+    },
+    "x": 2200,
+    "y": 427,
+    "width": 99,
+    "height": 99,
+    "hidden": true,
+    "sort": 10
+   },
+   {
+    "_id": "AVDNmEIor9pOVZYi",
+    "texture": {
+     "src": "modules/bnb-garden-raid/tiles/obstacle-minor.webp"
+    },
+    "x": 776,
+    "y": 557,
+    "width": 99,
+    "height": 99,
+    "hidden": true,
+    "sort": 10
+   },
+   {
+    "_id": "QO8vfV5ZCRIBudsn",
+    "texture": {
+     "src": "modules/bnb-garden-raid/tiles/obstacle-minor.webp"
+    },
+    "x": 1826,
+    "y": 557,
+    "width": 99,
+    "height": 99,
+    "hidden": true,
+    "sort": 10
+   },
+   {
+    "_id": "XUOWLcCLpzlTMi74",
+    "texture": {
+     "src": "modules/bnb-garden-raid/tiles/obstacle-stump.webp"
+    },
+    "x": 2876,
+    "y": 557,
+    "width": 99,
+    "height": 99,
+    "hidden": true,
+    "sort": 10
+   },
+   {
+    "_id": "MJvlCSStgvChXvPN",
+    "texture": {
+     "src": "modules/bnb-garden-raid/tiles/obstacle-snag.webp"
+    },
+    "x": 1076,
+    "y": 817,
+    "width": 99,
+    "height": 99,
+    "hidden": true,
+    "sort": 10
+   },
+   {
+    "_id": "YVVV5fyPVIFALiE8",
+    "texture": {
+     "src": "modules/bnb-garden-raid/tiles/obstacle-log.webp"
+    },
+    "x": 2126,
+    "y": 817,
+    "width": 99,
+    "height": 99,
+    "hidden": true,
+    "sort": 10
+   },
+   {
+    "_id": "C1ZcTZgc4G3T6XeU",
+    "texture": {
+     "src": "modules/bnb-garden-raid/tiles/obstacle-minor.webp"
+    },
+    "x": 1376,
+    "y": 1076,
+    "width": 99,
+    "height": 99,
+    "hidden": true,
+    "sort": 10
+   },
+   {
+    "_id": "2lZQOVVKI0QmRQOl",
+    "texture": {
+     "src": "modules/bnb-garden-raid/tiles/obstacle-minor.webp"
+    },
+    "x": 1000,
+    "y": 1206,
+    "width": 99,
+    "height": 99,
+    "hidden": true,
+    "sort": 10
+   },
+   {
+    "_id": "NcPbRW5MBvBoageM",
+    "texture": {
+     "src": "modules/bnb-garden-raid/tiles/obstacle-tree.webp"
+    },
+    "x": 2050,
+    "y": 1206,
+    "width": 99,
+    "height": 99,
+    "hidden": true,
+    "sort": 10
+   },
+   {
+    "_id": "uNPvCgq9Wq8T6jxx",
+    "texture": {
+     "src": "modules/bnb-garden-raid/tiles/obstacle-minor.webp"
+    },
+    "x": 626,
+    "y": 1336,
+    "width": 99,
+    "height": 99,
+    "hidden": true,
+    "sort": 10
+   },
+   {
+    "_id": "BFRDMSSNGJlBtrO3",
+    "texture": {
+     "src": "modules/bnb-garden-raid/tiles/obstacle-minor.webp"
+    },
+    "x": 1676,
+    "y": 1336,
+    "width": 99,
+    "height": 99,
+    "hidden": true,
+    "sort": 10
+   },
+   {
+    "_id": "9im1hZjDkeeIjeY3",
+    "texture": {
+     "src": "modules/bnb-garden-raid/tiles/obstacle-rock.webp"
+    },
+    "x": 2726,
+    "y": 1336,
+    "width": 99,
+    "height": 99,
+    "hidden": true,
+    "sort": 10
+   },
+   {
+    "_id": "pHqTYZTOC1vEqldj",
+    "texture": {
+     "src": "modules/bnb-garden-raid/tiles/obstacle-minor.webp"
+    },
+    "x": 2350,
+    "y": 1466,
+    "width": 99,
+    "height": 99,
+    "hidden": true,
+    "sort": 10
+   },
+   {
+    "_id": "pvbMl399KhRWqr72",
+    "texture": {
+     "src": "modules/bnb-garden-raid/tiles/obstacle-minor.webp"
+    },
+    "x": 926,
+    "y": 1596,
+    "width": 99,
+    "height": 99,
+    "hidden": true,
+    "sort": 10
+   },
+   {
+    "_id": "B64av8m92lls5emE",
+    "texture": {
+     "src": "modules/bnb-garden-raid/tiles/obstacle-minor.webp"
+    },
+    "x": 550,
+    "y": 1726,
+    "width": 99,
+    "height": 99,
+    "hidden": true,
+    "sort": 10
+   },
+   {
+    "_id": "Q6q6G84mC4JKGa8T",
+    "texture": {
+     "src": "modules/bnb-garden-raid/tiles/obstacle-minor.webp"
+    },
+    "x": 1600,
+    "y": 1726,
+    "width": 99,
+    "height": 99,
+    "hidden": true,
+    "sort": 10
+   }
+  ],
+  "tokens": [
+   {
+    "_id": "pwjLiRGqMlj4aXmq",
+    "name": "Dachshund",
+    "actorId": "Q0STu20eFCHFaqdu",
+    "actorLink": false,
+    "texture": {
+     "src": "modules/bnb-garden-raid/tokens/creatures/small-dog.webp"
+    },
+    "width": 1,
+    "height": 1,
+    "x": 3225,
+    "y": 909,
+    "hidden": false,
+    "disposition": -1,
+    "rotation": 0,
+    "displayBars": 30,
+    "bar1": {
+     "attribute": "hp"
+    },
+    "displayName": 30
+   }
+  ],
+  "drawings": [],
+  "flags": {
+   "bnb-garden-raid": {
+    "source": "Bunnies & Burrows Battleboards; grid aligned to the printed hexes"
+   }
+  }
+ },
+ {
+  "_id": "OiN4kEQJuT6BWQb7",
+  "name": "Garden Raid 5: In the Garden (Farm)",
+  "folder": null,
+  "navigation": true,
+  "navOrder": 4,
+  "navName": "",
+  "width": 2768,
+  "height": 2103,
+  "padding": 0,
+  "backgroundColor": "#2a3b24",
+  "levels": [
+   {
+    "_id": "Uqf8qcLupfWJAk2L",
+    "name": "Board",
+    "sort": 0,
+    "background": {
+     "src": "modules/bnb-garden-raid/maps/farm.webp"
+    }
+   }
+  ],
+  "initialLevel": "Uqf8qcLupfWJAk2L",
+  "grid": {
+   "type": 2,
+   "size": 250,
+   "distance": 1,
+   "units": "hex",
+   "style": "solidLines",
+   "thickness": 1,
+   "color": "#000000",
+   "alpha": 0.0
+  },
+  "tokenVision": false,
+  "fog": {
+   "exploration": false
+  },
+  "environment": {
+   "globalLight": {
+    "enabled": true
+   },
+   "darknessLevel": 0
+  },
+  "notes": [
+   {
+    "_id": "yt42iI7kjw6XpO2a",
+    "entryId": "EeKPYVIBGUBf2UGI",
+    "pageId": "JdwHDlbU99UkxVlK",
+    "x": 1750,
+    "y": 794,
+    "text": "Scene 5: The Garden",
+    "fontSize": 32,
+    "iconSize": 64,
+    "texture": {
+     "src": "icons/svg/book.svg",
+     "tint": "#ffd24a"
+    },
+    "textAnchor": 1,
+    "global": false
+   }
+  ],
+  "tiles": [
+   {
+    "_id": "KjFRN6vyuCI7bPc6",
+    "texture": {
+     "src": "modules/bnb-garden-raid/tiles/lettuce.webp"
+    },
+    "x": 1548,
+    "y": 933,
+    "width": 155,
+    "height": 155,
+    "hidden": true,
+    "sort": 10
+   },
+   {
+    "_id": "D5aYCQ96KQG4Cj1u",
+    "texture": {
+     "src": "modules/bnb-garden-raid/tiles/lettuce.webp"
+    },
+    "x": 1672,
+    "y": 1582,
+    "width": 155,
+    "height": 155,
+    "hidden": true,
+    "sort": 10
+   },
+   {
+    "_id": "H9F4bFQ3VZZQ54W6",
+    "texture": {
+     "src": "modules/bnb-garden-raid/tiles/squash.webp"
+    },
+    "x": 2048,
+    "y": 933,
+    "width": 155,
+    "height": 155,
+    "hidden": true,
+    "sort": 10
+   },
+   {
+    "_id": "54Hw480Gxr3XXY9f",
+    "texture": {
+     "src": "modules/bnb-garden-raid/tiles/squash.webp"
+    },
+    "x": 1048,
+    "y": 933,
+    "width": 155,
+    "height": 155,
+    "hidden": true,
+    "sort": 10
+   },
+   {
+    "_id": "sdDbq0nCfxV2A2Eb",
+    "texture": {
+     "src": "modules/bnb-garden-raid/tiles/eggplant.webp"
+    },
+    "x": 2048,
+    "y": 1799,
+    "width": 155,
+    "height": 155,
+    "hidden": true,
+    "sort": 10
+   },
+   {
+    "_id": "6OOk4WekWXWBNFhF",
+    "texture": {
+     "src": "modules/bnb-garden-raid/tiles/tomato.webp"
+    },
+    "x": 1548,
+    "y": 1366,
+    "width": 155,
+    "height": 155,
+    "hidden": true,
+    "sort": 10
+   },
+   {
+    "_id": "KudvGCCGkHrSLBzu",
+    "texture": {
+     "src": "modules/bnb-garden-raid/tiles/onion.webp"
+    },
+    "x": 1298,
+    "y": 933,
+    "width": 155,
+    "height": 155,
+    "hidden": true,
+    "sort": 10
+   },
+   {
+    "_id": "I8dIK4ltVNwu2OXO",
+    "texture": {
+     "src": "modules/bnb-garden-raid/tiles/onion.webp"
+    },
+    "x": 1798,
+    "y": 1799,
+    "width": 155,
+    "height": 155,
+    "hidden": true,
+    "sort": 10
+   },
+   {
+    "_id": "wg4gbknSoG3V8Sdh",
+    "texture": {
+     "src": "modules/bnb-garden-raid/tiles/strawberries.webp"
+    },
+    "x": 1548,
+    "y": 1799,
+    "width": 155,
+    "height": 155,
+    "hidden": true,
+    "sort": 10
+   },
+   {
+    "_id": "rfWG69veNgZdy6SJ",
+    "texture": {
+     "src": "modules/bnb-garden-raid/tiles/strawberries.webp"
+    },
+    "x": 1798,
+    "y": 933,
+    "width": 155,
+    "height": 155,
+    "hidden": true,
+    "sort": 10
+   }
+  ],
+  "tokens": [
+   {
+    "_id": "3Jvu6P1GkGCQPmUU",
+    "name": "Cat",
+    "actorId": "tftTN4bClhpRoerL",
+    "actorLink": false,
+    "texture": {
+     "src": "modules/bnb-garden-raid/tokens/creatures/house-cat.webp"
+    },
+    "width": 1,
+    "height": 1,
+    "x": 2375,
+    "y": 217,
+    "hidden": true,
+    "disposition": -1,
+    "rotation": 0,
+    "displayBars": 30,
+    "bar1": {
+     "attribute": "hp"
+    },
+    "displayName": 30
+   },
+   {
+    "_id": "YJykizgHZ6g1vRmY",
+    "name": "Dog",
+    "actorId": "XRRNqhiJjsfHHDUh",
+    "actorLink": false,
+    "texture": {
+     "src": "modules/bnb-garden-raid/tokens/creatures/medium-dog.webp"
+    },
+    "width": 1,
+    "height": 1,
+    "x": 1250,
+    "y": 0,
+    "hidden": true,
+    "disposition": 0,
+    "rotation": 0,
+    "displayBars": 30,
+    "bar1": {
+     "attribute": "hp"
+    },
+    "displayName": 30
+   },
+   {
+    "_id": "vm45uwExP15h07Xr",
+    "name": "Girl",
+    "actorId": "dXR8hxwJcvWn7Vfk",
+    "actorLink": false,
+    "texture": {
+     "src": "icons/svg/mystery-man.svg"
+    },
+    "width": 1,
+    "height": 1,
+    "x": 250,
+    "y": 0,
+    "hidden": true,
+    "disposition": 0,
+    "rotation": 0,
+    "displayBars": 30,
+    "bar1": {
+     "attribute": "hp"
+    },
+    "displayName": 30
+   },
+   {
+    "_id": "VcbH0wJOsHMATMMu",
+    "name": "Boy",
+    "actorId": "4wLMGn9LWp4PJFZ4",
+    "actorLink": false,
+    "texture": {
+     "src": "icons/svg/mystery-man.svg"
+    },
+    "width": 1,
+    "height": 1,
+    "x": 500,
+    "y": 0,
+    "hidden": true,
+    "disposition": 0,
+    "rotation": 0,
+    "displayBars": 30,
+    "bar1": {
+     "attribute": "hp"
+    },
+    "displayName": 30
+   },
+   {
+    "_id": "bjGyPVKDZ2iAuAXl",
+    "name": "Housewife",
+    "actorId": "Q40c2z3X3qSvAnhc",
+    "actorLink": false,
+    "texture": {
+     "src": "icons/svg/mystery-man.svg"
+    },
+    "width": 1,
+    "height": 1,
+    "x": 750,
+    "y": 0,
+    "hidden": true,
+    "disposition": -1,
+    "rotation": 0,
+    "displayBars": 30,
+    "bar1": {
+     "attribute": "hp"
+    },
+    "displayName": 30
+   }
+  ],
+  "drawings": [],
+  "flags": {
+   "bnb-garden-raid": {
+    "source": "Bunnies & Burrows Battleboards; grid aligned to the printed hexes"
+   }
+  }
+ },
+ {
+  "_id": "j35XvFDoVGufSWcU",
+  "name": "Garden Raid 6: The Trap (Pine Forest)",
+  "folder": null,
+  "navigation": true,
+  "navOrder": 5,
+  "navName": "",
+  "width": 2768,
+  "height": 2103,
+  "padding": 0,
+  "backgroundColor": "#2a3b24",
+  "levels": [
+   {
+    "_id": "cIBe2nAbqdkIbqA9",
+    "name": "Board",
+    "sort": 0,
+    "background": {
+     "src": "modules/bnb-garden-raid/maps/pine-forest.webp"
+    }
+   }
+  ],
+  "initialLevel": "cIBe2nAbqdkIbqA9",
+  "grid": {
+   "type": 2,
+   "size": 250,
+   "distance": 1,
+   "units": "hex",
+   "style": "solidLines",
+   "thickness": 1,
+   "color": "#000000",
+   "alpha": 0.0
+  },
+  "tokenVision": false,
+  "fog": {
+   "exploration": false
+  },
+  "environment": {
+   "globalLight": {
+    "enabled": true
+   },
+   "darknessLevel": 0
+  },
+  "notes": [
+   {
+    "_id": "HgPxoihlKvrKagQy",
+    "entryId": "EeKPYVIBGUBf2UGI",
+    "pageId": "hsSoe3guTkRHv46I",
+    "x": 1375,
+    "y": 1876,
+    "text": "Scene 6: Trap Snapper",
+    "fontSize": 32,
+    "iconSize": 64,
+    "texture": {
+     "src": "icons/svg/book.svg",
+     "tint": "#ffd24a"
+    },
+    "textAnchor": 1,
+    "global": false
+   }
+  ],
+  "tiles": [
+   {
+    "_id": "9GVHRzHMF74gBM6a",
+    "texture": {
+     "src": "modules/bnb-garden-raid/tiles/carrots.webp"
+    },
+    "x": 1048,
+    "y": 1366,
+    "width": 155,
+    "height": 155,
+    "hidden": true,
+    "sort": 10
+   },
+   {
+    "_id": "IzL9LflzEVP7t4LD",
+    "texture": {
+     "src": "modules/bnb-garden-raid/tiles/stick.webp"
+    },
+    "x": 298,
+    "y": 933,
+    "width": 155,
+    "height": 155,
+    "hidden": true,
+    "sort": 10
+   },
+   {
+    "_id": "iFJvRVJU6v2IkpdV",
+    "texture": {
+     "src": "modules/bnb-garden-raid/tiles/length-of-vine.webp"
+    },
+    "x": 1298,
+    "y": 500,
+    "width": 155,
+    "height": 155,
+    "hidden": true,
+    "sort": 10
+   },
+   {
+    "_id": "XGwVzSFf11FjYkdy",
+    "texture": {
+     "src": "modules/bnb-garden-raid/tiles/glint-of-metal.webp"
+    },
+    "x": 1922,
+    "y": 1149,
+    "width": 155,
+    "height": 155,
+    "hidden": true,
+    "sort": 10
+   },
+   {
+    "_id": "mUMbZeiUHTNVanD6",
+    "texture": {
+     "src": "modules/bnb-garden-raid/tiles/disturbed-earth.webp"
+    },
+    "x": 2422,
+    "y": 716,
+    "width": 155,
+    "height": 155,
+    "hidden": true,
+    "sort": 10
+   },
+   {
+    "_id": "1NulGJFSenak8Kos",
+    "texture": {
+     "src": "modules/bnb-garden-raid/tiles/length-of-vine.webp"
+    },
+    "x": 672,
+    "y": 283,
+    "width": 155,
+    "height": 155,
+    "hidden": true,
+    "sort": 10
+   }
+  ],
+  "tokens": [],
+  "drawings": [
+   {
+    "_id": "mXS51ygva7SBLqxk",
+    "shape": {
+     "type": "p",
+     "width": 266,
+     "height": 266,
+     "points": [
+      132.8,
+      0.0,
+      247.8,
+      66.4,
+      247.8,
+      199.2,
+      132.8,
+      265.6,
+      17.8,
+      199.2,
+      17.8,
+      66.4
+     ]
+    },
+    "x": 742,
+    "y": 1311,
+    "fillType": 1,
+    "fillColor": "#000000",
+    "fillAlpha": 0.45,
+    "strokeWidth": 4,
+    "strokeColor": "#ff4040",
+    "text": "Trap entrance (shaded hex)",
+    "fontSize": 28,
+    "textColor": "#ffffff",
+    "hidden": true
+   }
+  ],
+  "flags": {
+   "bnb-garden-raid": {
+    "source": "Bunnies & Burrows Battleboards; grid aligned to the printed hexes"
+   }
+  }
+ }
+]

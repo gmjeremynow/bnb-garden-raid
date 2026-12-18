@@ -1,0 +1,93 @@
+[
+ {
+  "_id": "tQ0jFaJm4vr6tiDi",
+  "name": "Lettuce",
+  "type": "gear",
+  "img": "modules/bnb-garden-raid/tiles/lettuce.webp",
+  "folder": "Garden food",
+  "system": {
+   "quantity": 1,
+   "carried": "mouth",
+   "kind": "food",
+   "description": "<p>Garden Raid food worth <strong>2</strong> points: a rabbit that escapes the garden with it earns 2 AP.</p><p>Too large for the fur: it must be carried in the mouth.</p>"
+  }
+ },
+ {
+  "_id": "oSo2StrdhDB1kw7s",
+  "name": "Squash",
+  "type": "gear",
+  "img": "modules/bnb-garden-raid/tiles/squash.webp",
+  "folder": "Garden food",
+  "system": {
+   "quantity": 1,
+   "carried": "mouth",
+   "kind": "food",
+   "description": "<p>Garden Raid food worth <strong>2</strong> points: a rabbit that escapes the garden with it earns 2 AP.</p><p>Too large for the fur: it must be carried in the mouth.</p>"
+  }
+ },
+ {
+  "_id": "rJdk0JoWwP8iKEcp",
+  "name": "Eggplant",
+  "type": "gear",
+  "img": "modules/bnb-garden-raid/tiles/eggplant.webp",
+  "folder": "Garden food",
+  "system": {
+   "quantity": 1,
+   "carried": "mouth",
+   "kind": "food",
+   "description": "<p>Garden Raid food worth <strong>3</strong> points: a rabbit that escapes the garden with it earns 3 AP.</p><p>Too large for the fur: it must be carried in the mouth.</p>"
+  }
+ },
+ {
+  "_id": "vPF9jtPeHSaNWKQ6",
+  "name": "Tomato",
+  "type": "gear",
+  "img": "modules/bnb-garden-raid/tiles/tomato.webp",
+  "folder": "Garden food",
+  "system": {
+   "quantity": 1,
+   "carried": "mouth",
+   "kind": "food",
+   "description": "<p>Garden Raid food worth <strong>3</strong> points: a rabbit that escapes the garden with it earns 3 AP.</p><p>Too large for the fur: it must be carried in the mouth.</p>"
+  }
+ },
+ {
+  "_id": "mt0VBhRx3ie1WUQ4",
+  "name": "Small onion",
+  "type": "gear",
+  "img": "modules/bnb-garden-raid/tiles/onion.webp",
+  "folder": "Garden food",
+  "system": {
+   "quantity": 1,
+   "carried": "fur",
+   "kind": "food",
+   "description": "<p>Garden Raid food worth <strong>1</strong> point: a rabbit that escapes the garden with it earns 1 AP.</p><p>Small enough to tuck into the fur.</p>"
+  }
+ },
+ {
+  "_id": "nPlfzmixzyazq5R0",
+  "name": "Strawberries",
+  "type": "gear",
+  "img": "modules/bnb-garden-raid/tiles/strawberries.webp",
+  "folder": "Garden food",
+  "system": {
+   "quantity": 1,
+   "carried": "fur",
+   "kind": "food",
+   "description": "<p>Garden Raid food worth <strong>1</strong> point: a rabbit that escapes the garden with it earns 1 AP.</p><p>Small enough to tuck into the fur.</p>"
+  }
+ },
+ {
+  "_id": "mqDwswyqzUa7vqoH",
+  "name": "Carrots (trap bait)",
+  "type": "gear",
+  "img": "modules/bnb-garden-raid/tiles/carrots.webp",
+  "folder": "Garden food",
+  "system": {
+   "quantity": 1,
+   "carried": "mouth",
+   "kind": "food",
+   "description": "<p>Bait in the live trap of Scene 6. Prized food.</p>"
+  }
+ }
+]

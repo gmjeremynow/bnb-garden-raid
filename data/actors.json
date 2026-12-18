@@ -1,0 +1,513 @@
+[
+ {
+  "_id": "F47iiY7t7d39WHEz",
+  "name": "Yaupon",
+  "type": "character",
+  "img": "modules/bnb-garden-raid/tokens/creatures/yaupon.webp",
+  "folder": "Characters",
+  "system": {
+   "details": {
+    "species": "rabbit",
+    "biography": "<p>Storyteller of the warren and the kits' guide on the garden raid.</p><p>See @UUID[JournalEntry.EeKPYVIBGUBf2UGI.JournalEntryPage.FSobN1sDgExnY0Iy]{Yaupon}. The adventure gives no statistics for him.</p>"
+   },
+   "profession": "storyteller"
+  },
+  "items": [
+   {
+    "name": "Redberry",
+    "type": "herb",
+    "img": "icons/svg/oak.svg",
+    "system": {
+     "number": 11,
+     "clarity": "Clear",
+     "effectClass": "Medicinal",
+     "trait": "CON",
+     "habitat": "Orchard, Rocky Hillside",
+     "source": "Floral",
+     "part": "Fruit",
+     "quality": "Musky",
+     "tone": "Fragrant",
+     "prep": "Chew",
+     "delivery": "Contact",
+     "effect": "cure wounds SML*",
+     "formula": "@sml",
+     "kind": "heal",
+     "prepared": true,
+     "preparerSml": 0,
+     "quantity": 2,
+     "carried": "container",
+     "description": "<p><strong>Medicinal</strong> herb (CON), No. 11 on Black Adder's Honeycomb.</p><p><strong>Odor:</strong> Clear · Musky · Fragrant. <strong>Source:</strong> Floral fruit.</p><p><strong>Habitat:</strong> Orchard, Rocky Hillside.</p><p><strong>Preparation:</strong> Chew. <strong>Delivery:</strong> Contact.</p><p><strong>Effect:</strong> cure wounds SML* (the preparer's SML Rating).</p>"
+    },
+    "_id": "z8LUWqavr0tNdJOa"
+   },
+   {
+    "_id": "pUHujMIGxDVVZFDX",
+    "name": "Woven bag",
+    "type": "gear",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+     "quantity": 1,
+     "carried": "container",
+     "kind": "container",
+     "description": "<p>Yaupon's woven bag.</p>"
+    }
+   }
+  ],
+  "prototypeToken": {
+   "name": "Yaupon",
+   "actorLink": true,
+   "disposition": 1,
+   "texture": {
+    "src": "modules/bnb-garden-raid/tokens/creatures/yaupon.webp"
+   },
+   "displayBars": 30,
+   "bar1": {
+    "attribute": "hp"
+   }
+  }
+ },
+ {
+  "name": "Dachshund",
+  "type": "creature",
+  "img": "modules/bnb-garden-raid/tokens/creatures/small-dog.webp",
+  "prototypeToken": {
+   "name": "Dachshund",
+   "actorLink": false,
+   "disposition": -1,
+   "texture": {
+    "src": "modules/bnb-garden-raid/tokens/creatures/small-dog.webp"
+   },
+   "width": 1,
+   "height": 1,
+   "displayBars": 30,
+   "bar1": {
+    "attribute": "hp"
+   }
+  },
+  "system": {
+   "group": "Chaser",
+   "category": "Chaser",
+   "traits": {
+    "str": {
+     "rating": 2,
+     "mod": 0
+    },
+    "spd": {
+     "rating": 3,
+     "mod": 0
+    },
+    "int": {
+     "rating": 4,
+     "mod": 0
+    },
+    "agi": {
+     "rating": 2,
+     "mod": 0
+    },
+    "con": {
+     "rating": 5,
+     "mod": 0
+    },
+    "mys": {
+     "rating": 2,
+     "mod": 0
+    },
+    "sml": {
+     "rating": 4,
+     "mod": 0
+    },
+    "cha": {
+     "rating": 4,
+     "mod": 0
+    }
+   },
+   "hp": {
+    "value": 25,
+    "max": 25
+   },
+   "mp": 2,
+   "spotDV": 4,
+   "ipd": 6,
+   "fd": null,
+   "fleeDV": null,
+   "armor": 0,
+   "dsBonus": 0,
+   "attacks": "bite",
+   "special": "Intruder Alert; Shake",
+   "language": "Dogs",
+   "description": "<p><strong>Chasers</strong> (predator). Special abilities: Intruder Alert; Shake.</p><p>Uses the Bestiary's Dog, small (Terrier). The adventure says to use the Small Dog (Terrier) for the farmer's dachshund.</p>"
+  },
+  "_id": "Q0STu20eFCHFaqdu",
+  "folder": "Creatures"
+ },
+ {
+  "name": "Cat",
+  "type": "creature",
+  "img": "modules/bnb-garden-raid/tokens/creatures/house-cat.webp",
+  "prototypeToken": {
+   "name": "Cat",
+   "actorLink": false,
+   "disposition": -1,
+   "texture": {
+    "src": "modules/bnb-garden-raid/tokens/creatures/house-cat.webp"
+   },
+   "width": 1,
+   "height": 1,
+   "displayBars": 30,
+   "bar1": {
+    "attribute": "hp"
+   }
+  },
+  "system": {
+   "group": "Stalker",
+   "category": "Stalker",
+   "traits": {
+    "str": {
+     "rating": 2,
+     "mod": 0
+    },
+    "spd": {
+     "rating": 1,
+     "mod": 0
+    },
+    "int": {
+     "rating": 4,
+     "mod": 0
+    },
+    "agi": {
+     "rating": 3,
+     "mod": 0
+    },
+    "con": {
+     "rating": 5,
+     "mod": 0
+    },
+    "mys": {
+     "rating": 1,
+     "mod": 0
+    },
+    "sml": {
+     "rating": 2,
+     "mod": 0
+    },
+    "cha": {
+     "rating": 4,
+     "mod": 0
+    }
+   },
+   "hp": {
+    "value": 35,
+    "max": 35
+   },
+   "mp": 4,
+   "spotDV": 6,
+   "ipd": 8,
+   "fd": null,
+   "fleeDV": null,
+   "armor": 0,
+   "dsBonus": 0,
+   "attacks": "bite, claw",
+   "special": "Mouser",
+   "language": "Cats",
+   "description": "<p><strong>Stalkers</strong> (predator). Special abilities: Mouser.</p><p>Uses the Bestiary's Farm Cat (Maine Coon). The adventure says only &quot;a cat&quot;; the Farm Cat is used here. Swap in another cat if you prefer.</p>"
+  },
+  "_id": "tftTN4bClhpRoerL",
+  "folder": "Creatures"
+ },
+ {
+  "name": "Dog",
+  "type": "creature",
+  "img": "modules/bnb-garden-raid/tokens/creatures/medium-dog.webp",
+  "prototypeToken": {
+   "name": "Dog",
+   "actorLink": false,
+   "disposition": -1,
+   "texture": {
+    "src": "modules/bnb-garden-raid/tokens/creatures/medium-dog.webp"
+   },
+   "width": 1,
+   "height": 1,
+   "displayBars": 30,
+   "bar1": {
+    "attribute": "hp"
+   }
+  },
+  "system": {
+   "group": "Chaser",
+   "category": "Chaser",
+   "traits": {
+    "str": {
+     "rating": 3,
+     "mod": 0
+    },
+    "spd": {
+     "rating": 2,
+     "mod": 0
+    },
+    "int": {
+     "rating": 6,
+     "mod": 0
+    },
+    "agi": {
+     "rating": 2,
+     "mod": 0
+    },
+    "con": {
+     "rating": 9,
+     "mod": 0
+    },
+    "mys": {
+     "rating": 2,
+     "mod": 0
+    },
+    "sml": {
+     "rating": 5,
+     "mod": 0
+    },
+    "cha": {
+     "rating": 5,
+     "mod": 0
+    }
+   },
+   "hp": {
+    "value": 45,
+    "max": 45
+   },
+   "mp": 4,
+   "spotDV": 4,
+   "ipd": 10,
+   "fd": null,
+   "fleeDV": null,
+   "armor": 0,
+   "dsBonus": 0,
+   "attacks": "bite",
+   "special": "Intruder Alert; Shake",
+   "language": "Dogs",
+   "description": "<p><strong>Chasers</strong> (predator). Special abilities: Intruder Alert; Shake.</p><p>Uses the Bestiary's Dog, medium (Border Collie). The adventure says only &quot;a dog&quot;, which approaches and barks but does not attack; the Medium Dog is used here.</p>"
+  },
+  "_id": "XRRNqhiJjsfHHDUh",
+  "folder": "Creatures"
+ },
+ {
+  "name": "Girl",
+  "type": "creature",
+  "img": "icons/svg/mystery-man.svg",
+  "prototypeToken": {
+   "name": "Girl",
+   "actorLink": false,
+   "disposition": 0,
+   "texture": {
+    "src": "icons/svg/mystery-man.svg"
+   },
+   "width": 1,
+   "height": 1,
+   "displayBars": 30,
+   "bar1": {
+    "attribute": "hp"
+   }
+  },
+  "system": {
+   "group": "Human",
+   "category": "Humans",
+   "traits": {
+    "str": {
+     "rating": 2,
+     "mod": 0
+    },
+    "spd": {
+     "rating": 1,
+     "mod": 0
+    },
+    "int": {
+     "rating": 8,
+     "mod": 0
+    },
+    "agi": {
+     "rating": 1,
+     "mod": 0
+    },
+    "con": {
+     "rating": 15,
+     "mod": 0
+    },
+    "mys": {
+     "rating": 0,
+     "mod": 0
+    },
+    "sml": {
+     "rating": 0,
+     "mod": 0
+    },
+    "cha": {
+     "rating": 0,
+     "mod": 0
+    }
+   },
+   "hp": {
+    "value": 75,
+    "max": 75
+   },
+   "mp": 2,
+   "spotDV": 4,
+   "ipd": 8,
+   "fd": null,
+   "fleeDV": null,
+   "armor": 0,
+   "dsBonus": 0,
+   "attacks": "",
+   "special": "",
+   "language": "",
+   "description": "<p><strong>Humans</strong>. Special abilities: none.</p><p>Uses the Bestiary's Girl. Runs after a rabbit to try to catch it.</p>"
+  },
+  "_id": "dXR8hxwJcvWn7Vfk",
+  "folder": "Creatures"
+ },
+ {
+  "name": "Boy",
+  "type": "creature",
+  "img": "icons/svg/mystery-man.svg",
+  "prototypeToken": {
+   "name": "Boy",
+   "actorLink": false,
+   "disposition": 0,
+   "texture": {
+    "src": "icons/svg/mystery-man.svg"
+   },
+   "width": 1,
+   "height": 1,
+   "displayBars": 30,
+   "bar1": {
+    "attribute": "hp"
+   }
+  },
+  "system": {
+   "group": "Human",
+   "category": "Humans",
+   "traits": {
+    "str": {
+     "rating": 2,
+     "mod": 0
+    },
+    "spd": {
+     "rating": 1,
+     "mod": 0
+    },
+    "int": {
+     "rating": 8,
+     "mod": 0
+    },
+    "agi": {
+     "rating": 2,
+     "mod": 0
+    },
+    "con": {
+     "rating": 15,
+     "mod": 0
+    },
+    "mys": {
+     "rating": 0,
+     "mod": 0
+    },
+    "sml": {
+     "rating": 0,
+     "mod": 0
+    },
+    "cha": {
+     "rating": 0,
+     "mod": 0
+    }
+   },
+   "hp": {
+    "value": 75,
+    "max": 75
+   },
+   "mp": 2,
+   "spotDV": 4,
+   "ipd": 8,
+   "fd": null,
+   "fleeDV": null,
+   "armor": 0,
+   "dsBonus": 0,
+   "attacks": "",
+   "special": "Stone Throwing",
+   "language": "",
+   "description": "<p><strong>Humans</strong>. Special abilities: Stone Throwing.</p><p>Uses the Bestiary's Boy. Runs after a rabbit to try to catch it.</p>"
+  },
+  "_id": "4wLMGn9LWp4PJFZ4",
+  "folder": "Creatures"
+ },
+ {
+  "name": "Housewife",
+  "type": "creature",
+  "img": "icons/svg/mystery-man.svg",
+  "prototypeToken": {
+   "name": "Housewife",
+   "actorLink": false,
+   "disposition": 0,
+   "texture": {
+    "src": "icons/svg/mystery-man.svg"
+   },
+   "width": 1,
+   "height": 1,
+   "displayBars": 30,
+   "bar1": {
+    "attribute": "hp"
+   }
+  },
+  "system": {
+   "group": "Human",
+   "category": "Humans",
+   "traits": {
+    "str": {
+     "rating": 3,
+     "mod": 0
+    },
+    "spd": {
+     "rating": 1,
+     "mod": 0
+    },
+    "int": {
+     "rating": 6,
+     "mod": 0
+    },
+    "agi": {
+     "rating": 1,
+     "mod": 0
+    },
+    "con": {
+     "rating": 20,
+     "mod": 0
+    },
+    "mys": {
+     "rating": 0,
+     "mod": 0
+    },
+    "sml": {
+     "rating": 0,
+     "mod": 0
+    },
+    "cha": {
+     "rating": 0,
+     "mod": 0
+    }
+   },
+   "hp": {
+    "value": 100,
+    "max": 100
+   },
+   "mp": 1,
+   "spotDV": 2,
+   "ipd": 8,
+   "fd": null,
+   "fleeDV": null,
+   "armor": 0,
+   "dsBonus": 0,
+   "attacks": "",
+   "special": "",
+   "language": "",
+   "description": "<p><strong>Humans</strong>. Special abilities: none.</p><p>Uses the Bestiary's Townie. The Bestiary has no Housewife; the Townie is used for her statistics. She chases the nearest rabbit with a broom, doing 1 point of damage each round.</p>"
+  },
+  "_id": "Q40c2z3X3qSvAnhc",
+  "folder": "Creatures"
+ }
+]

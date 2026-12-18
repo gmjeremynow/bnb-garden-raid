@@ -1,0 +1,10 @@
+[
+ {
+  "_id": "huLQxzYX5Rp1LP2Y",
+  "name": "Garden Raid: Farm creature check",
+  "type": "script",
+  "img": "icons/svg/dice-target.svg",
+  "command": "// The Garden Raid, Scene 5: does a farm creature appear this round?\nconst barking = await foundry.applications.api.DialogV2.confirm({ window: { title: \"Farm creature check\" }, content: \"<p>Is the dog barking? (A creature then appears on 1-2 instead of 1.)</p>\", rejectClose: false });\nconst roll = await new Roll(\"1d6\").evaluate();\nconst appears = roll.total <= (barking ? 2 : 1);\nawait roll.toMessage({ flavor: `Farm creature check${barking ? \" (dog barking)\" : \"\"}: ${appears ? \"something appears!\" : \"nothing appears\"}`, whisper: ChatMessage.getWhisperRecipients(\"GM\") });\nif (appears) {\n  const table = game.tables.get(\"MO9iuX11jupG3mmk\");\n  if (table) await table.draw({ rollMode: \"gmroll\" });\n}",
+  "scope": "global"
+ }
+]

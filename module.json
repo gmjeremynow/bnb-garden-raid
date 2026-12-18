@@ -1,0 +1,19 @@
+{
+  "id": "bnb-garden-raid",
+  "title": "The Garden Raid for Bunnies & Burrows",
+  "description": "The Garden Raid, the introductory Bunnies & Burrows adventure, restated in plain words for the Bunnies & Burrows system: a journal with every scene, the four mini-games (Ice Crack, Herb Scramble, Fox & Rabbit, Trap Snapper) and the AP awards; five scenes on the official boards with hex grids aligned to the printed hexes (Ice Crack sheet, Orchard, Pursuit Board, Farm, Pine Forest) and their hidden herbs, obstacles, vegetables, trap clues and farm creatures already placed; Yaupon, the dachshund and the farm creatures; the garden food; a farm-creature table and macro; and the official rabbit and predator tokens. Imports into the world on first load.",
+  "version": "0.1.0",
+  "compatibility": { "minimum": "14", "verified": "14" },
+  "authors": [ { "name": "Jeremy Clifford" } ],
+  "relationships": {
+    "systems": [
+      { "id": "bunnies-burrows", "type": "system", "compatibility": { "minimum": "0.1.2" },
+        "manifest": "https://github.com/gmjeremynow/bunnies-burrows/releases/latest/download/system.json" }
+    ]
+  },
+  "esmodules": [ "scripts/garden-raid.mjs" ],
+  "library": false,
+  "url": "https://github.com/gmjeremynow/bnb-garden-raid",
+  "manifest": "https://github.com/gmjeremynow/bnb-garden-raid/releases/latest/download/module.json",
+  "download": "https://github.com/gmjeremynow/bnb-garden-raid/releases/download/v0.1.0/bnb-garden-raid.zip"
+}
